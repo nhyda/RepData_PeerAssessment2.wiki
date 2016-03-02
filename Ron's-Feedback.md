@@ -1,0 +1,6 @@
+- Great idea using `cache=TRUE`. I'm not sure the .rds was necessary if used with caching - might just double the file-size footprint
+- I like that you borrowed a controlled vocabulary. This one still seems a bit large though (53 categories). This is harder to plot. I stuck with major categories from dept of homeland security which resulted in 12 or so categories.
+- In general, I think it's good idea to suppress warnings in the final knitr html/pdf output so you don't confuse collaborators. You can use `warning=FALSE` in the knitr chunk or `suppressWarnings()` in R.
+- Not sure what your results are in section 3.1
+- Hard to see which categories are most dangerous on bar chart because of small font/numerous categories.
+- Would be nice to stratify weather event by state or year.
