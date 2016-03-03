@@ -6,6 +6,6 @@
 * A few suggestions I can think of
 
 1. would it be better that the order of state for each EVTYPE is not alphabet but by their actual number. 
-1. would it be better if XX state cutoff is dynamic instead of fixed. So we can see top 5 or 3 state for each EVtype instead of one XX state for FLOOD for example. 
+1. would it be better if XX state cutoff is dynamic to exclude the top 3 for each EVTYPE instead of fixed for all EVtype. So we can see top 3 state for each EVtype (I am thinking of the benefit for an interactive application that user can zoom in on each EVtype so they don't see only one XX state for FLOOD for example). 
 
-* you do have a lot of hard-coded code for data filter, I think it would be better to generalized to handle new analysis with new data. Especially the plot for top 10 category. 
+* you do have a lot of hard-coded code for data filter. I is highly reproducible for this data. But I think it would be better to generalized the method to handle new analysis with new data. Especially the plot for top 10 category. 
